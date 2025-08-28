@@ -1,6 +1,6 @@
 # Nginx en Docker — Ejercicio Básico
 
-Pequeño proyecto para levantar un servidor web **Nginx** dentro de un **contenedor Docker** y servir una página estática. Ideal para practicar conceptos base: build de imagen, mapeo de puertos y ciclo de vida de contenedores.
+Pequeño proyecto para levantar un servidor web **Nginx** dentro de un **contenedor Docker** y levantar una página estática. Ideal para practicar conceptos base: build de imagen, mapeo de puertos y ciclo de vida de contenedores.
 
 ## Requisitos
 > [!IMPORTANT]
@@ -10,7 +10,7 @@ Pequeño proyecto para levantar un servidor web **Nginx** dentro de un **contene
 
 ```bash
 # 1) Clonar
-git clone https://github.com/PlayerCodeDev/docker-nginx-exercise.git nginx-docker-exercise && cd nginx-docker-exercise
+git clone https://github.com/PlayerCodeDev/nginx-docker-exercise.git nginx-docker-exercise && cd nginx-docker-exercise
 
 # 2) Construir la imagen (usa el Dockerfile de la raíz)
 docker build -t web-nginx:latest .
