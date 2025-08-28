@@ -10,7 +10,7 @@ Pequeño proyecto para levantar un servidor web **Nginx** dentro de un **contene
 
 ```bash
 # 1) Clonar
-git clone <URL_DE_TU_REPO> nginx-docker-exercise && cd nginx-docker-exercise
+git clone https://github.com/PlayerCodeDev/docker-nginx-exercise.git nginx-docker-exercise && cd nginx-docker-exercise
 
 # 2) Construir la imagen (usa el Dockerfile de la raíz)
 docker build -t web-nginx:latest .
